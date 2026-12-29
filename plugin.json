@@ -1,0 +1,7 @@
+{
+	"$schema": "https://pi.dev/schemas/pi-roam-plugin.schema.json",
+	"name": "justemu.openviking",
+	"version": "0.1.0",
+	"title": "OpenViking Memory",
+	"description": "OpenViking long-term memory backend for Pi Roam: automatic session capture and place-scoped recall."
+}
