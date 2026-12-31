@@ -8,6 +8,7 @@
 		"memory"
 	],
 	"license": "MIT",
+	"repository": "github:justemu/piroam-openviking",
 	"type": "module",
 	"exports": {
 		"./contract": "./contract.ts"

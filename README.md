@@ -63,10 +63,16 @@ From a local checkout:
 pi-roam plugin install /path/to/piroam-openviking
 ```
 
-Or from npm / GitHub (once published):
+From GitHub:
 
 ```sh
 pi-roam plugin install github:justemu/piroam-openviking
+```
+
+Or from npm (once published):
+
+```sh
+pi-roam plugin install npm:piroam-openviking
 ```
 
 Then apply the plugin in Pi Roam (`pi__control__plugins__apply` or **Apply** on the Plugins page).
