@@ -69,7 +69,7 @@ From GitHub:
 pi-roam plugin install github:justemu/piroam-openviking
 ```
 
-Or from npm (once published):
+Or from npm:
 
 ```sh
 pi-roam plugin install npm:piroam-openviking
